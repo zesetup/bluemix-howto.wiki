@@ -11,5 +11,6 @@ kubectl run tomcat854 --image=registry.eu-de.bluemix.net/maks_s/tomcat-8.5:1 --e
 bectl exec -it  test-1910323299-l95t9 -- /bin/bash
 
 ### Bluemix 
+To know External IP:
 bx cs workers mycluster
 
