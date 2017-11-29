@@ -25,6 +25,7 @@ Persist volumes
 
     kubectl get pv
     kubectl get pvc
+    kubectl describe pvc
  
 
 To know External IP:
