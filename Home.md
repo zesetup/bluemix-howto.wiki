@@ -7,7 +7,9 @@ Execute in container:
 
     docker exec -it 91112dc987cd   /bin/bash
 
+Mount volume in container:
 
+docker run -v /dev/my-app:/var/app myapp
 
 ### Kubernetes
     kubectl get pods
