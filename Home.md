@@ -4,12 +4,16 @@ Create and run:
     docker run -it --rm -p 8080:8080 tomcat-8.5 /bin/bash
 
 Execute in container:
-
+    
     docker exec -it 91112dc987cd   /bin/bash
 
 Mount volume in container:
+    
+    docker run -v /dev/my-app:/var/app myapp
 
-docker run -v /dev/my-app:/var/app myapp
+Commit container as new images
+    
+    docker commit  c749ce4460a5 tomcat-8.5:7
 
 ### Kubernetes
     kubectl get pods
@@ -21,18 +25,22 @@ docker run -v /dev/my-app:/var/app myapp
 
 ### Bluemix 
 
+#### Add docker image to registry
+   docker tag tomcat-8.5:7 registry.eu-de.bluemix.net/maks_s/tomcat-8.5:7
+   docker push registry.eu-de.bluemix.net/maks_s/tomcat-8.5:7
+#### Info:
+
     kubectl get pods
     kubectl get services
+    kubectl describe pod tomcat8-1190008683-0n05n
 
-Persist volumes
+#### Persist volumes
 
     kubectl get pv
     kubectl get pvc
     kubectl describe pvc
  
 
-To know External IP:
+##### To know External IP:
 
     bx cs workers mycluster
-
-
