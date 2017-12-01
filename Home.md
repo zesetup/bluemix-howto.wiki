@@ -16,7 +16,8 @@ docker run -v /dev/my-app:/var/app myapp
     kubectl get services
     kubectl get nodes
     kubectl run tomcat854 --image=registry.eu-de.bluemix.net/maks_s/tomcat-8.5:1 --expose --port=8080
-    cubectl exec -it  test-1910323299-l95t9 -- /bin/bash
+    kubectl exec -it  test-1910323299-l95t9 -- /bin/bash
+    kubectl get pod tomcat8store -o yaml --export > tomcat8store-pod.yaml
 
 ### Bluemix 
 
