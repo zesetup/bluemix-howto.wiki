@@ -25,17 +25,18 @@ Commit container as new images
 
 ### Bluemix 
 
+    bx login
 #### Add docker image to registry
    docker tag tomcat-8.5:7 registry.eu-de.bluemix.net/maks_s/tomcat-8.5:7
    docker push registry.eu-de.bluemix.net/maks_s/tomcat-8.5:7
 #### Info:
-
+    bx cs init
+    bx cs cluster-config mycluster
     kubectl get pods
     kubectl get services
     kubectl describe pod tomcat8-1190008683-0n05n
 
 #### Persist volumes
-
     kubectl get pv
     kubectl get pvc
     kubectl describe pvc
