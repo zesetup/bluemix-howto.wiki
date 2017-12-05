@@ -26,10 +26,14 @@ Commit container as new images
 ### Bluemix 
 
     bx login
+    bx cs clusters
+    bx cs cluster-config mycluster
+    export KUBECONFIG=/Users/<user_name>/.bluemix/plugins/container-service/clusters/<pr_firm_cluster>/kube-config-prod-dal10-pr_firm_cluster.yml
 #### Add docker image to registry
-
-   docker tag tomcat-8.5:7 registry.eu-de.bluemix.net/maks_s/tomcat-8.5:7
-   docker push registry.eu-de.bluemix.net/maks_s/tomcat-8.5:7
+    bx cr login
+    bx cr namespace-add maks_s
+    docker tag tomcat-8.5:7 registry.eu-de.bluemix.net/maks_s/tomcat-8.5:7
+    docker push registry.eu-de.bluemix.net/maks_s/tomcat-8.5:7
 
 #### Info:
     bx cs init
