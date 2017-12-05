@@ -27,8 +27,10 @@ Commit container as new images
 
     bx login
 #### Add docker image to registry
+
    docker tag tomcat-8.5:7 registry.eu-de.bluemix.net/maks_s/tomcat-8.5:7
    docker push registry.eu-de.bluemix.net/maks_s/tomcat-8.5:7
+
 #### Info:
     bx cs init
     bx cs cluster-config mycluster
